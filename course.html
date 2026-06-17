@@ -3,228 +3,242 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Courses — ATS College Ujjain</title>
+    <title>Courses — ATS College Ujjain | Professional Programs</title>
     <meta name="description" content="Explore professional courses at ATS College Ujjain — BCA, MCA, BTech, MTech, MBA, BCom, BSc, BPharma, LLB with quality education and career guidance.">
     <link rel="icon" href="images/logo.png" type="image/png">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <nav class="navbar navbar-expand-lg shadow-sm sticky-top">
+
+    <!-- ========== Navbar ========== -->
+    <nav class="navbar navbar-expand-lg sticky-top" id="mainNavbar">
         <div class="container">
             <a class="navbar-brand d-flex align-items-center" href="index.html">
-                <img src="images/logo.png" alt="ATS Logo" width="85" class="me-2">
-                <span class="fw-bold">ATS</span>
+                <img src="images/logo.png" alt="ATS College Logo" width="55" class="me-2">
+                <span class="brand-text">ATS COLLEGE</span>
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
-                aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="about.html">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" href="course.html">Courses</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Contact</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="faculty.html">Faculty</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="facility.html">Facilities</a>
-                    </li>
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="course.html">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faculty.html">Faculty</a></li>
+                    <li class="nav-item"><a class="nav-link" href="facility.html">Facilities</a></li>
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
-                            Departments
-                        </a>
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Departments</a>
                         <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="#">Engineering</a></li>
-                            <li><a class="dropdown-item" href="#">Managment</a></li>
+                            <li><a class="dropdown-item" href="#">Management</a></li>
                             <li><a class="dropdown-item" href="#">Pharmacy</a></li>
                             <li><a class="dropdown-item" href="#">Science</a></li>
-                            <li><a class="dropdown-item" href="#">business</a></li>
+                            <li><a class="dropdown-item" href="#">Commerce</a></li>
                             <li><a class="dropdown-item" href="#">Law</a></li>
                         </ul>
                     </li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-2"><a href="apply.html" class="btn btn-gold btn-sm px-4 py-2">Apply Now</a></li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <section class="py-5 courses_section">
+    <!-- ========== Page Hero ========== -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 data-reveal>Our <span class="highlight">Courses</span></h1>
+            <nav aria-label="breadcrumb" data-reveal data-reveal-delay="100">
+                <ol class="breadcrumb justify-content-center">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Courses</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- ========== Courses Section ========== -->
+    <section class="section-padding courses_section">
         <div class="container">
             <div class="text-center mb-5">
-                <h5 class="text-primary fw-bold">
-                    OUR COURSES
-                </h5>
-                <h1 class="fw-bold mb-3">
-                    Explore Our Professional Courses
-                </h1>
-                <p class="text-secondary w-75 mx-auto">
-                    We provide industry-focused education programs
-                    designed to develop practical knowledge, technical
-                    skills, leadership qualities, and successful careers
-                    for students in various professional fields.
+                <span class="section-badge" data-reveal>OUR PROGRAMS</span>
+                <h2 class="section-title" data-reveal data-reveal-delay="100">Explore Our Professional Courses</h2>
+                <p class="section-subtitle" data-reveal data-reveal-delay="200">
+                    Industry-focused education programs designed to develop practical knowledge, technical skills, leadership qualities, and successful careers.
                 </p>
             </div>
 
             <div class="row g-4">
                 <!-- BCA -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="card shadow course_card h-100">
-                        <img src="images/bca.jpg" class="card-img-top" alt="BCA Course" loading="lazy">
+                <div class="col-lg-4 col-md-6" data-reveal data-reveal-delay="100">
+                    <div class="course_card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="images/bca.jpg" alt="BCA Course" loading="lazy">
+                            <span class="card-img-overlay-badge">3 Years</span>
+                        </div>
                         <div class="card-body">
-                            <h4 class="fw-bold">BCA</h4>
-                            <p class="text-secondary">
-                                Learn programming, web development,
-                                and software technologies.
-                            </p>
-                            <a href="#" class="btn btn-primary">
-                                Read More
-                            </a>
+                            <h4>BCA — Computer Application</h4>
+                            <div class="course-meta">
+                                <span><i class="bi bi-clock"></i> 6 Semesters</span>
+                                <span><i class="bi bi-mortarboard"></i> UG Program</span>
+                            </div>
+                            <p>Learn programming, web development, databases, and software technologies for a career in IT.</p>
+                            <a href="apply.html" class="btn btn-outline-gold btn-sm">Apply Now <i class="bi bi-arrow-right ms-1"></i></a>
                         </div>
                     </div>
                 </div>
 
                 <!-- MCA -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="card shadow course_card h-100">
-                        <img src="images/mca.jpg" class="card-img-top" alt="MCA Course" loading="lazy">
+                <div class="col-lg-4 col-md-6" data-reveal data-reveal-delay="200">
+                    <div class="course_card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="images/mca.jpg" alt="MCA Course" loading="lazy">
+                            <span class="card-img-overlay-badge">2 Years</span>
+                        </div>
                         <div class="card-body">
-                            <h4 class="fw-bold">MCA</h4>
-                            <p class="text-secondary">
-                                Advanced computer applications and
-                                software development skills.
-                            </p>
-                            <a href="#" class="btn btn-primary">
-                                Read More
-                            </a>
+                            <h4>MCA — Computer Application</h4>
+                            <div class="course-meta">
+                                <span><i class="bi bi-clock"></i> 4 Semesters</span>
+                                <span><i class="bi bi-mortarboard"></i> PG Program</span>
+                            </div>
+                            <p>Advanced computer applications, AI/ML, cloud computing, and software development skills.</p>
+                            <a href="apply.html" class="btn btn-outline-gold btn-sm">Apply Now <i class="bi bi-arrow-right ms-1"></i></a>
                         </div>
                     </div>
                 </div>
 
                 <!-- BTech -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="card shadow course_card h-100">
-                        <img src="images/btech.jpg" class="card-img-top" alt="BTech Course" loading="lazy">
+                <div class="col-lg-4 col-md-6" data-reveal data-reveal-delay="300">
+                    <div class="course_card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="images/btech.jpg" alt="BTech Course" loading="lazy">
+                            <span class="card-img-overlay-badge">4 Years</span>
+                        </div>
                         <div class="card-body">
-                            <h4 class="fw-bold">BTech</h4>
-                            <p class="text-secondary">
-                                Engineering programs with practical
-                                and technical learning.
-                            </p>
-                            <a href="#" class="btn btn-primary">
-                                Read More
-                            </a>
+                            <h4>BTech — Technology</h4>
+                            <div class="course-meta">
+                                <span><i class="bi bi-clock"></i> 8 Semesters</span>
+                                <span><i class="bi bi-mortarboard"></i> UG Program</span>
+                            </div>
+                            <p>Engineering programs with practical technical learning, labs, and industry projects.</p>
+                            <a href="apply.html" class="btn btn-outline-gold btn-sm">Apply Now <i class="bi bi-arrow-right ms-1"></i></a>
                         </div>
                     </div>
                 </div>
 
                 <!-- MTech -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="card shadow course_card h-100">
-                        <img src="images/mtech.jpg" class="card-img-top" alt="MTech Course" loading="lazy">
+                <div class="col-lg-4 col-md-6" data-reveal data-reveal-delay="100">
+                    <div class="course_card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="images/mtech.jpg" alt="MTech Course" loading="lazy">
+                            <span class="card-img-overlay-badge">2 Years</span>
+                        </div>
                         <div class="card-body">
-                            <h4 class="fw-bold">MTech</h4>
-                            <p class="text-secondary">
-                                Specialized engineering and research
-                                oriented technical education.
-                            </p>
-                            <a href="#" class="btn btn-primary">
-                                Read More
-                            </a>
+                            <h4>MTech — Technology</h4>
+                            <div class="course-meta">
+                                <span><i class="bi bi-clock"></i> 4 Semesters</span>
+                                <span><i class="bi bi-mortarboard"></i> PG Program</span>
+                            </div>
+                            <p>Specialized engineering and research-oriented technical education for advanced career paths.</p>
+                            <a href="apply.html" class="btn btn-outline-gold btn-sm">Apply Now <i class="bi bi-arrow-right ms-1"></i></a>
                         </div>
                     </div>
                 </div>
 
                 <!-- MBA -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="card shadow course_card h-100">
-                        <img src="images/mba.jpg" class="card-img-top" alt="MBA Course" loading="lazy">
+                <div class="col-lg-4 col-md-6" data-reveal data-reveal-delay="200">
+                    <div class="course_card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="images/mba.jpg" alt="MBA Course" loading="lazy">
+                            <span class="card-img-overlay-badge">2 Years</span>
+                        </div>
                         <div class="card-body">
-                            <h4 class="fw-bold">MBA</h4>
-                            <p class="text-secondary">
-                                Build leadership, business,
-                                and management skills.
-                            </p>
-                            <a href="#" class="btn btn-primary">
-                                Read More
-                            </a>
+                            <h4>MBA — Business Administration</h4>
+                            <div class="course-meta">
+                                <span><i class="bi bi-clock"></i> 4 Semesters</span>
+                                <span><i class="bi bi-mortarboard"></i> PG Program</span>
+                            </div>
+                            <p>Build leadership, business strategy, finance, and management skills for corporate excellence.</p>
+                            <a href="apply.html" class="btn btn-outline-gold btn-sm">Apply Now <i class="bi bi-arrow-right ms-1"></i></a>
                         </div>
                     </div>
                 </div>
 
                 <!-- BCom -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="card shadow course_card h-100">
-                        <img src="images/bcom.jpg" class="card-img-top" alt="BCom Course" loading="lazy">
+                <div class="col-lg-4 col-md-6" data-reveal data-reveal-delay="300">
+                    <div class="course_card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="images/bcom.jpg" alt="BCom Course" loading="lazy">
+                            <span class="card-img-overlay-badge">3 Years</span>
+                        </div>
                         <div class="card-body">
-                            <h4 class="fw-bold">BCom</h4>
-                            <p class="text-secondary">
-                                Commerce, accounting, taxation,
-                                and finance education.
-                            </p>
-                            <a href="#" class="btn btn-primary">
-                                Read More
-                            </a>
+                            <h4>BCom — Commerce</h4>
+                            <div class="course-meta">
+                                <span><i class="bi bi-clock"></i> 6 Semesters</span>
+                                <span><i class="bi bi-mortarboard"></i> UG Program</span>
+                            </div>
+                            <p>Commerce, accounting, taxation, GST, and finance education with practical training.</p>
+                            <a href="apply.html" class="btn btn-outline-gold btn-sm">Apply Now <i class="bi bi-arrow-right ms-1"></i></a>
                         </div>
                     </div>
                 </div>
 
                 <!-- BSc -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="card shadow course_card h-100">
-                        <img src="images/bsc.jpg" class="card-img-top" alt="BSc Course" loading="lazy">
+                <div class="col-lg-4 col-md-6" data-reveal data-reveal-delay="100">
+                    <div class="course_card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="images/bsc.jpg" alt="BSc Course" loading="lazy">
+                            <span class="card-img-overlay-badge">3 Years</span>
+                        </div>
                         <div class="card-body">
-                            <h4 class="fw-bold">BSc</h4>
-                            <p class="text-secondary">
-                                Science-focused education with
-                                practical laboratory learning.
-                            </p>
-                            <a href="#" class="btn btn-primary">
-                                Read More
-                            </a>
+                            <h4>BSc — Science</h4>
+                            <div class="course-meta">
+                                <span><i class="bi bi-clock"></i> 6 Semesters</span>
+                                <span><i class="bi bi-mortarboard"></i> UG Program</span>
+                            </div>
+                            <p>Science-focused education with advanced laboratory learning and research opportunities.</p>
+                            <a href="apply.html" class="btn btn-outline-gold btn-sm">Apply Now <i class="bi bi-arrow-right ms-1"></i></a>
                         </div>
                     </div>
                 </div>
 
                 <!-- BPharma -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="card shadow course_card h-100">
-                        <img src="images/bpharma.jpg" class="card-img-top" alt="BPharma Course" loading="lazy">
+                <div class="col-lg-4 col-md-6" data-reveal data-reveal-delay="200">
+                    <div class="course_card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="images/bpharma.jpg" alt="BPharma Course" loading="lazy">
+                            <span class="card-img-overlay-badge">4 Years</span>
+                        </div>
                         <div class="card-body">
-                            <h4 class="fw-bold">BPharma</h4>
-                            <p class="text-secondary">
-                                Pharmaceutical sciences and
-                                healthcare-related education.
-                            </p>
-                            <a href="#" class="btn btn-primary">
-                                Read More
-                            </a>
+                            <h4>BPharma — Pharmacy</h4>
+                            <div class="course-meta">
+                                <span><i class="bi bi-clock"></i> 8 Semesters</span>
+                                <span><i class="bi bi-mortarboard"></i> UG Program</span>
+                            </div>
+                            <p>Pharmaceutical sciences and healthcare-related education with lab-based learning.</p>
+                            <a href="apply.html" class="btn btn-outline-gold btn-sm">Apply Now <i class="bi bi-arrow-right ms-1"></i></a>
                         </div>
                     </div>
                 </div>
 
                 <!-- LLB -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="card shadow course_card h-100">
-                        <img src="images/llb.jpg" class="card-img-top" alt="LLB Course" loading="lazy">
+                <div class="col-lg-4 col-md-6" data-reveal data-reveal-delay="300">
+                    <div class="course_card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="images/llb.jpg" alt="LLB Course" loading="lazy">
+                            <span class="card-img-overlay-badge">3 Years</span>
+                        </div>
                         <div class="card-body">
-                            <h4 class="fw-bold">LLB</h4>
-                            <p class="text-secondary">
-                                Legal studies, constitutional law,
-                                and professional advocacy education.
-                            </p>
-                            <a href="#" class="btn btn-primary">
-                                Read More
-                            </a>
+                            <h4>LLB — Law</h4>
+                            <div class="course-meta">
+                                <span><i class="bi bi-clock"></i> 6 Semesters</span>
+                                <span><i class="bi bi-mortarboard"></i> UG Program</span>
+                            </div>
+                            <p>Legal studies, constitutional law, criminal law, and professional advocacy education.</p>
+                            <a href="apply.html" class="btn btn-outline-gold btn-sm">Apply Now <i class="bi bi-arrow-right ms-1"></i></a>
                         </div>
                     </div>
                 </div>
@@ -232,43 +246,73 @@
         </div>
     </section>
 
+    <!-- ========== CTA ========== -->
+    <section class="admission-cta-section section-padding text-center">
+        <div class="container position-relative">
+            <span class="section-badge" data-reveal>GET STARTED</span>
+            <h2 class="mt-3" data-reveal data-reveal-delay="100">Can't Decide? <span class="highlight">We'll Help You</span></h2>
+            <p data-reveal data-reveal-delay="200">Talk to our academic counselors and find the perfect course for your career goals.</p>
+            <a href="contact.html" class="btn btn-gold" data-reveal data-reveal-delay="300">
+                <i class="bi bi-chat-dots me-2"></i>Talk to Counselor
+            </a>
+        </div>
+    </section>
+
+    <!-- ========== Footer ========== -->
     <footer class="footer_section">
         <div class="container">
-            <div class="row">
+            <div class="row g-4">
                 <div class="col-lg-4 mb-4">
                     <img src="images/logo.png" alt="ATS College Logo" class="footer-logo">
+                    <h5 class="mt-2" style="padding-bottom:0;">ATS College, Ujjain</h5>
+                    <p class="footer-description mt-3">Providing quality education with modern learning techniques and experienced faculty since 2005.</p>
+                    <div class="footer-social mt-3">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
                 </div>
-                <div class="col-lg-2 mb-4">
+                <div class="col-lg-2 col-md-4 mb-4">
                     <h5>Quick Links</h5>
                     <ul class="list-unstyled">
                         <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About</a></li>
+                        <li><a href="about.html">About Us</a></li>
                         <li><a href="course.html">Courses</a></li>
                         <li><a href="faculty.html">Faculty</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
-                <div class="col-lg-3 mb-4">
-                    <h5>Contact</h5>
-                    <p>📞 +91 9876543210</p>
-                    <p>✉ info@atscollege.edu.in</p>
-                    <p>📍 Ujjain, MP</p>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5>Programs</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">BCA</a></li>
+                        <li><a href="#">MCA</a></li>
+                        <li><a href="#">BTech</a></li>
+                        <li><a href="#">MBA</a></li>
+                        <li><a href="#">LLB</a></li>
+                    </ul>
                 </div>
-                <div class="col-lg-3 mb-4">
-                    <h5>Follow Us</h5>
-                    <a href="#" class="d-block mb-2">Facebook</a>
-                    <a href="#" class="d-block mb-2">Instagram</a>
-                    <a href="#" class="d-block mb-2">LinkedIn</a>
-                    <a href="#" class="d-block mb-2">YouTube</a>
+                <div class="col-lg-4 col-md-4 mb-4">
+                    <h5>Contact Info</h5>
+                    <p><i class="bi bi-telephone-fill me-2" style="color:var(--gold)"></i> +91 9876543210</p>
+                    <p><i class="bi bi-envelope-fill me-2" style="color:var(--gold)"></i> info@atscollege.edu.in</p>
+                    <p><i class="bi bi-geo-alt-fill me-2" style="color:var(--gold)"></i> Ujjain, Madhya Pradesh</p>
                 </div>
             </div>
             <hr>
-            <div class="text-center">
-                © 2026 ATS College. All Rights Reserved.
+            <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center">
+                <span>© 2026 ATS College. All Rights Reserved.</span>
+                <span class="mt-2 mt-md-0">Designed with <i class="bi bi-heart-fill" style="color:var(--gold)"></i> for Excellence</span>
             </div>
         </div>
     </footer>
 
+    <button id="backToTop" class="btn btn-gold" style="position:fixed;bottom:30px;right:30px;width:50px;height:50px;border-radius:50%;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:all 0.3s;z-index:999;padding:0;">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
 </body>
 </html>
